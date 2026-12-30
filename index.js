@@ -173,7 +173,7 @@ ZongJi.prototype._options = function({
 	filename,
 	position,
 	startAtEnd,
-	cacheInterval = 0, // in seconds, determines how often to check if binlog is updated
+	cacheInterval = 0, // in milliseconds, determines how often to check if binlog is updated
 }) {
 	this.options = {
 		serverId,
@@ -233,7 +233,7 @@ ZongJi.prototype.get = function(name) {
 // - `filename`, `position` the position of binlog to beigin with
 // - `startAtEnd` if true, will update filename / postion automatically
 // - `includeEvents`, `excludeEvents`, `includeSchema`, `exludeSchema` filter different binlog events bubbling
-// - `cacheInterval` in seconds, determines how often to compare current and most recently seen binlog position, off by default
+// - `cacheInterval` in milliseconds, determines how often to compare current and most recently seen binlog position, off by default
 ZongJi.prototype.start = function(options = {}) {
 	this._options(options)
 	this._filters(options)
