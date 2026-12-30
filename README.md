@@ -260,6 +260,10 @@ I learnt many things from following resources while making ZongJi.
 - https://github.com/jeremycole/mysql_binlog (Ruby implemenation of MySQL binlog parser)
 - http://dev.mysql.com/doc/internals/en/date-and-time-data-type-representation.html
 
+## Contributing
+
+When opening a pull request, confirm the base repository is `ISoft-Data-Systems/zongji` and the base branch is `master`. This repo is a fork, so GitHub and VS Code default new PRs to the upstream `nevill/zongji` repo instead.
+
 ## License
 
 MIT
