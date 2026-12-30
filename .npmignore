@@ -5,6 +5,7 @@
 
 test/
 build/
+docs/
 npm-install-stamp
 
 *.sublime-project
